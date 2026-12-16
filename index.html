@@ -1,177 +1,238 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hikam Fajduani</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
-    <script src='https://kit.fontawesome.com/a076d05399.js' crossorigin='anonymous'></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
-    <link rel="shortcut icon" type="image/png" href="images/hikam-profile.png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hikam Fajduani — UI/UX & Graphic Designer</title>
+  <meta name="description" content="Hikam Fajduani is an Information Systems student at Universitas Indonesia who designs interfaces, publications and videos.">
+  <meta name="theme-color" content="#1D2430">
+  <meta property="og:title" content="Hikam Fajduani — UI/UX & Graphic Designer">
+  <meta property="og:description" content="Portfolio of UI/UX projects and social media design work.">
+  <meta property="og:image" content="images/hikam-profile.webp">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-    <nav>
-        <div class="menu-toggle" id="mobile-menu">
-            <span class="bar"></span>
-            <span class="bar"></span>
-            <span class="bar"></span>
-        </div>
-        <ul class="nav-links">
-            <li><a href="#about">About Me</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a style="background-color: #EEEEEE; border-radius: 5px; color: #222831; font-weight: bold; padding-left: 10px; padding-right: 10px;" href="#home">Hikam Fajduani</a></li>
-            <li><a href="#experiences">Experience</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Main">
+      <a class="nav__brand" href="#top">
+        <img src="images/favicon.png" alt="" width="32" height="32">
+        <span>Hikam Fajduani</span>
+      </a>
+      <button class="nav__toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+      <ul class="nav__links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a class="nav__cta" href="#contact">Contact</a></li>
+      </ul>
     </nav>
+  </header>
 
-    <header id="home">
-        <img src="images/hikam-profile.png" alt="My Photo" class="photo-placeholder">
-        <h2>Hi! I'm <strong>Hikam</strong></h2>
-    </header>
-
-    <section id="about">
-        <h2>About Me</h2>
-        <p>Hello! My name is <strong>Hikam Fajduani</strong>, and I am an <strong>Information Systems</strong> student at the <strong>University of Indonesia.</strong> I thrive on learning new things and am passionate about <strong>graphic design</strong> and <strong>video editing.</strong> I am highly interested in <strong>UI/UX</strong> and <strong>frontend development.</strong> Teamwork comes naturally to me, and I am known for my strong work ethic. Despite my fear of cats 😺🐈, I remain enthusiastic and dedicated in all my professional endeavors.</p>
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__text">
+        <p class="hero__hello">Hi! I'm Hikam 👋</p>
+        <h1 class="hero__title">I design interfaces, publications &amp; stories people actually look at.</h1>
+        <p class="hero__lead">Information Systems student at Universitas Indonesia, focused on UI/UX and frontend, with years of graphic design and video editing for student organizations.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#projects">See my projects</a>
+          <a class="btn btn--ghost" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <div class="hero__visual" aria-hidden="true">
+        <div class="hero__disc"></div>
+        <img class="hero__photo" src="images/hikam-profile.webp" alt="" width="900" height="1069" fetchpriority="high">
+      </div>
     </section>
 
-    <section id="projects">
-        <h2>Projects</h2>
-        <div class="wrapper"> 
-            <i id="left-projects" class="fa-solid  fas fa-angle-left"></i> 
-            <ul class="carousel"> 
-                <li class="card"> 
-                    <div class="img"><img src="images/project-simpro.jpg" alt="" draggable="false"> </div> 
-                    <h2 style="font-weight:bold;"> 
-                          SIMPRO 
-                    </h2> 
-                    <span>2024</span> 
-                    <p>SIMPRO (Sistem Informasi Manajemen Proyek) is a project management application to enhance the efficiency and effectiveness of construction project management. Designed with features tailored to project needs and a user-friendly interface, this application enables companies to easily and accurately monitor, organize, and control all aspects of construction projects.</p>
-                    <a href="https://www.figma.com/design/MDCkPcLLTkHknDMgexUyiT/Portofolio-UI%2FUX?node-id=6-98" target="_blank" rel="noopener noreferrer">View Hi-Fi</a>
-                </li> 
-                <li class="card"> 
-                    <div class="img"><img src="images/project - kms bemfmipa.jpg" alt="" draggable="false"> </div> 
-                    <h2 style="font-weight:bold;"> 
-                          KMS BEM FMIPA
-                    </h2> 
-                    <span>2024</span> 
-                    <p>KMS BEM FMIPA app serves as the go-to platform for BEM FMIPA UI 2024, facilitating seamless internal and external organizational management. Boasting features like FAQ, issue reporting, forums, and more, it's the ultimate tool for streamlined collaboration and problem-solving.</p>
-                    <a href="https://www.figma.com/design/MDCkPcLLTkHknDMgexUyiT/Portofolio-UI%2FUX?node-id=32-11391" target="_blank" rel="noopener noreferrer">View Hi-Fi</a>
-                </li> 
-                <li class="card"> 
-                    <div class="img"><img src="images/project-greencinque.jpg" alt="" draggable="false"> </div> 
-                    <h2 style="font-weight:bold;"> 
-                          GreenCinque 
-                    </h2> 
-                    <span>2023</span> 
-                    <p>GreenCinque innovates e-waste management, sorting and recycling electronics while generating jobs and a circular economy. Users deposit waste, creating roles for pickers and recyclers. Recycled products are sold on our e-commerce platform, benefiting both the environment and the economy.</p>
-                    <a href="https://www.figma.com/design/MDCkPcLLTkHknDMgexUyiT/Portofolio-UI%2FUX?node-id=2-5742" target="_blank" rel="noopener noreferrer">View Hi-Fi</a>
-                </li> 
-                <li class="card"> 
-                    <div class="img"><img src="images/project - nutricoach.jpg" alt="" draggable="false"> </div> 
-                    <h2 style="font-weight:bold;"> 
-                          NutriCoach 
-                    </h2> 
-                    <span>2023</span> 
-                    <p>NutriCoach is an AI health app offers personalized advice on exercise, nutrition, and health goals. Analyzing user data, it provides tailored support for healthier lifestyle choices, potentially reducing disease risks and improving community well-being.</p>
-                    <a href="https://www.figma.com/design/MDCkPcLLTkHknDMgexUyiT/Portofolio-UI%2FUX?node-id=32-16843" target="_blank" rel="noopener noreferrer">View Hi-Fi</a>
-                </li> 
-            </ul> 
-            <i id="right-projects" class="fa-solid fas fa-angle-right"></i> 
-        </div> 
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+      <div class="about__photo">
+        <img src="images/hikam-about.webp" alt="Hikam Fajduani on a phone call" width="800" height="999" loading="lazy">
+      </div>
+      <div class="about__body">
+        <h2 class="section__title">About me</h2>
+        <p>My name is <strong>Hikam Fajduani</strong>, an <strong>Information Systems</strong> student at the <strong>University of Indonesia</strong>. I love learning new things, and most of that energy goes into graphic design, video editing, and lately UI/UX and frontend development.</p>
+        <p>I work best in a team and I take my work seriously. The only thing that slows me down is cats 😺 — I'm scared of them, but I promise that's the only thing.</p>
+        <ul class="skills" aria-label="Skills">
+          <li>UI/UX design</li>
+          <li>Frontend development</li>
+          <li>Graphic design</li>
+          <li>Video editing</li>
+          <li>Social media publication</li>
+          <li>Figma</li>
+        </ul>
+      </div>
     </section>
 
-    <section id="experiences">
-        <h2>Social Media Managing Experiences</h2>
-        <div class="wrapper"> 
-            <i id="left-experiences" class="fa-solid  fas fa-angle-left"></i> 
-            <ul class="carousel"> 
-                <li class="card"> 
-                    <div class="img"><img src="images/instagram-bemfasilkom.jpg" alt="" draggable="false"> </div> 
-                    <h2 style="font-weight:bold;"> 
-                          BEM Fasilkom UI
-                    </h2> 
-                    <span>2021 - current</span> 
-                    <p>BEM Fasilkom UI is an executive student organization from the Faculty of Computer Science, University of Indonesia. At this organization, I work in managing publications and outgoing designs.</p>
-                    <a href="https://www.instagram.com/bemfasilkomui/" target="_blank" rel="noopener noreferrer">View More</a>
-                </li> 
-                <li class="card"> 
-                    <div class="img"><img src="images/instagram-pmbfasilkom.jpg" alt="" draggable="false"> </div> 
-                    <h2 style="font-weight:bold;"> 
-                          PMB Fasilkom UI
-                    </h2> 
-                    <span>2023</span> 
-                    <p>PMB Fasilkom is a coaching activity for new students at the Faculty of Computer Science, University of Indonesia. In this activity I act as head of the publication and design division.</p>
-                    <a href="https://www.instagram.com/pmbfasilkomui/" target="_blank" rel="noopener noreferrer">View More</a>
-                </li>
-                <li class="card"> 
-                    <div class="img"><img src="images/instagram-betisfasilkom.jpg" alt="" draggable="false"> </div> 
-                    <h2 style="font-weight:bold;"> 
-                          BETIS Fasilkom UI
-                    </h2> 
-                    <span>2022 - 2023</span> 
-                    <p>BETIS Fasilkom UI is a free study guidance activity for final year high school students who will continue their education to university and want to take the university entrance exam. In this activity I worked as a creative staff expert.</p>
-                    <a href="https://www.instagram.com/betisfasilkomui/" target="_blank" rel="noopener noreferrer">View More</a>
-                </li>
-                <li class="card"> 
-                    <div class="img"><img src="images/instagram-kontingencsui.jpg" alt="" draggable="false"> </div> 
-                    <h2 style="font-weight:bold;"> 
-                          Kontingen CSUI
-                    </h2> 
-                    <span>2021- current</span> 
-                    <p>Kontingen CSUI is social media under "Bidang Minat dan Bakat" of BEM Fasilkom UI. On this social media I work on the design and publication of the content that comes out.</p>
-                    <a href="https://www.instagram.com/kontingencsui/" target="_blank" rel="noopener noreferrer">View More</a>
-                </li>
-                <li class="card"> 
-                    <div class="img"><img src="images/instagram-adkesmacsui.jpg" alt="" draggable="false"> </div> 
-                    <h2 style="font-weight:bold;"> 
-                          Adkesma CSUI
-                    </h2> 
-                    <span>2021 -current</span> 
-                    <p>Adkesma CSUI is social media under the supervision of the Student Advocacy and Welfare Department of BEM Fasilkom UI. On this social media, I work on publications and designs that come out.</p>
-                    <a href="https://www.instagram.com/adkesmacsui/" target="_blank" rel="noopener noreferrer">View More</a>
-                </li>
-                <li class="card"> 
-                    <div class="img"><img src="images/instagram-fesrakui.jpg" alt="" draggable="false"> </div> 
-                    <h2 style="font-weight:bold;"> 
-                          Festival Rakyat UI
-                    </h2> 
-                    <span>2021</span> 
-                    <p>Festival Rakyat UI is a festival and social activity under the Community Service Department of BEM University of Indonesia. In this activity I act as creative staff who works on videos such as podcasts, bumpers and so on.</p>
-                    <a href="https://www.instagram.com/festivalrakyat/" target="_blank" rel="noopener noreferrer">View More</a>
-                </li>
-                <li class="card"> 
-                    <div class="img"><img src="images/instagram-fass.jpg" alt="" draggable="false"> </div> 
-                    <h2 style="font-weight:bold;"> 
-                        Forum Anak Sulawesi Selatan
-                    </h2> 
-                    <span>2020 2021</span> 
-                    <p>Forum Anak Sulawesi Selatan is an organization under the Ministry of Women's Empowerment and Child Protection of the Republic of Indonesia. In this organization I work as a creative media and publication staff.</p>
-                    <a href="https://www.instagram.com/forumanaksulawesiselatan/" target="_blank" rel="noopener noreferrer">View More</a>
-                </li>
-            </ul> 
-            <i id="right-experiences" class="fa-solid fas fa-angle-right"></i> 
-        </div> 
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="section__head">
+        <h2 class="section__title">Projects</h2>
+        <p class="section__intro">UI/UX case studies, from research to high-fidelity prototypes in Figma.</p>
+      </div>
+
+      <div class="projects">
+        <article class="project project--wide">
+          <a class="project__media" href="https://www.figma.com/design/MDCkPcLLTkHknDMgexUyiT/Portofolio-UI%2FUX?node-id=6-98" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+            <img src="images/project-simpro.webp" alt="" width="1080" height="887" loading="lazy">
+          </a>
+          <div class="project__body">
+            <p class="project__year">2024</p>
+            <h3>SIMPRO</h3>
+            <p>A project management information system for construction companies. It helps teams monitor, organize and control every part of a construction project through features built around real project needs and a friendly interface.</p>
+            <a class="project__link" href="https://www.figma.com/design/MDCkPcLLTkHknDMgexUyiT/Portofolio-UI%2FUX?node-id=6-98" target="_blank" rel="noopener noreferrer">View hi-fi design <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+          </div>
+        </article>
+
+        <article class="project">
+          <a class="project__media" href="https://www.figma.com/design/MDCkPcLLTkHknDMgexUyiT/Portofolio-UI%2FUX?node-id=32-11391" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+            <img src="images/project-kms-bemfmipa.webp" alt="" width="1200" height="844" loading="lazy">
+          </a>
+          <div class="project__body">
+            <p class="project__year">2024</p>
+            <h3>KMS BEM FMIPA</h3>
+            <p>A knowledge management platform for BEM FMIPA UI 2024, with FAQ, issue reporting and forums to keep internal and external coordination in one place.</p>
+            <a class="project__link" href="https://www.figma.com/design/MDCkPcLLTkHknDMgexUyiT/Portofolio-UI%2FUX?node-id=32-11391" target="_blank" rel="noopener noreferrer">View hi-fi design <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+          </div>
+        </article>
+
+        <article class="project">
+          <a class="project__media" href="https://www.figma.com/design/MDCkPcLLTkHknDMgexUyiT/Portofolio-UI%2FUX?node-id=2-5742" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+            <img src="images/project-greencinque.webp" alt="" width="1200" height="773" loading="lazy">
+          </a>
+          <div class="project__body">
+            <p class="project__year">2023</p>
+            <h3>GreenCinque</h3>
+            <p>An e-waste platform where users deposit electronics, pickers and recyclers get work, and recycled products are sold back through an e-commerce store — a small circular economy.</p>
+            <a class="project__link" href="https://www.figma.com/design/MDCkPcLLTkHknDMgexUyiT/Portofolio-UI%2FUX?node-id=2-5742" target="_blank" rel="noopener noreferrer">View hi-fi design <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+          </div>
+        </article>
+
+        <article class="project project--wide">
+          <a class="project__media" href="https://www.figma.com/design/MDCkPcLLTkHknDMgexUyiT/Portofolio-UI%2FUX?node-id=32-16843" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+            <img src="images/project-nutricoach.webp" alt="" width="1200" height="844" loading="lazy">
+          </a>
+          <div class="project__body">
+            <p class="project__year">2023</p>
+            <h3>NutriCoach</h3>
+            <p>An AI health app that gives personalized advice on exercise, nutrition and health goals based on the user's own data, helping people make healthier choices every day.</p>
+            <a class="project__link" href="https://www.figma.com/design/MDCkPcLLTkHknDMgexUyiT/Portofolio-UI%2FUX?node-id=32-16843" target="_blank" rel="noopener noreferrer">View hi-fi design <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+          </div>
+        </article>
+      </div>
     </section>
 
-  <footer id="contact">
-      <h2>Let's keep in touch!</h2>
-      <div class="icons">
-         <a href="https://www.instagram.com/hikamfajduani/" target="_blank" rel="noopener noreferrer">
-            <i class="fa-brands fa-instagram"></i>
-        </a>
-        <a href="https://www.linkedin.com/in/hikamfajduani/" target="_blank" rel="noopener noreferrer">
-            <i class="fa-brands fa-linkedin"></i>
-        </a>
-        <a href="https://github.com/hikamfajduani" target="_blank" rel="noopener noreferrer">
-            <i class="fa-brands fa-github"></i>
-        </a>
-    </div>
-  </div>
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+      <div class="section__head">
+        <h2 class="section__title">Social media experience</h2>
+        <p class="section__intro">Publication, design and video work for student organizations, newest first.</p>
+      </div>
+
+      <ol class="timeline">
+        <li class="xp">
+          <img class="xp__thumb" src="images/instagram-bemfasilkom.webp" alt="" width="700" height="537" loading="lazy">
+          <div class="xp__body">
+            <p class="xp__years">2021 – now</p>
+            <h3>BEM Fasilkom UI</h3>
+            <p class="xp__role">Publication &amp; design</p>
+            <p>The executive student organization of the Faculty of Computer Science, Universitas Indonesia. I manage publications and every design that goes out.</p>
+            <a href="https://www.instagram.com/bemfasilkomui/" target="_blank" rel="noopener noreferrer">@bemfasilkomui</a>
+          </div>
+        </li>
+        <li class="xp">
+          <img class="xp__thumb" src="images/instagram-kontingencsui.webp" alt="" width="700" height="538" loading="lazy">
+          <div class="xp__body">
+            <p class="xp__years">2021 – now</p>
+            <h3>Kontingen CSUI</h3>
+            <p class="xp__role">Design &amp; publication</p>
+            <p>The social media of the Interests and Talents division of BEM Fasilkom UI. I design and publish its content.</p>
+            <a href="https://www.instagram.com/kontingencsui/" target="_blank" rel="noopener noreferrer">@kontingencsui</a>
+          </div>
+        </li>
+        <li class="xp">
+          <img class="xp__thumb" src="images/instagram-adkesmacsui.webp" alt="" width="700" height="538" loading="lazy">
+          <div class="xp__body">
+            <p class="xp__years">2021 – now</p>
+            <h3>Adkesma CSUI</h3>
+            <p class="xp__role">Publication &amp; design</p>
+            <p>The social media of the Student Advocacy and Welfare department of BEM Fasilkom UI. I handle its publications and designs.</p>
+            <a href="https://www.instagram.com/adkesmacsui/" target="_blank" rel="noopener noreferrer">@adkesmacsui</a>
+          </div>
+        </li>
+        <li class="xp">
+          <img class="xp__thumb" src="images/instagram-pmbfasilkom.webp" alt="" width="700" height="536" loading="lazy">
+          <div class="xp__body">
+            <p class="xp__years">2023</p>
+            <h3>PMB Fasilkom UI</h3>
+            <p class="xp__role">Head of publication &amp; design</p>
+            <p>The onboarding program for new students of the Faculty of Computer Science. I led the publication and design division.</p>
+            <a href="https://www.instagram.com/pmbfasilkomui/" target="_blank" rel="noopener noreferrer">@pmbfasilkomui</a>
+          </div>
+        </li>
+        <li class="xp">
+          <img class="xp__thumb" src="images/instagram-betisfasilkom.webp" alt="" width="700" height="538" loading="lazy">
+          <div class="xp__body">
+            <p class="xp__years">2022 – 2023</p>
+            <h3>BETIS Fasilkom UI</h3>
+            <p class="xp__role">Creative staff expert</p>
+            <p>Free study guidance for final-year high school students preparing for the university entrance exam.</p>
+            <a href="https://www.instagram.com/betisfasilkomui/" target="_blank" rel="noopener noreferrer">@betisfasilkomui</a>
+          </div>
+        </li>
+        <li class="xp">
+          <img class="xp__thumb" src="images/instagram-fesrakui.webp" alt="" width="700" height="535" loading="lazy">
+          <div class="xp__body">
+            <p class="xp__years">2021</p>
+            <h3>Festival Rakyat UI</h3>
+            <p class="xp__role">Creative staff (video)</p>
+            <p>A festival and social event by the Community Service department of BEM UI. I produced videos such as podcasts and bumpers.</p>
+            <a href="https://www.instagram.com/festivalrakyat/" target="_blank" rel="noopener noreferrer">@festivalrakyat</a>
+          </div>
+        </li>
+        <li class="xp">
+          <img class="xp__thumb" src="images/instagram-fass.webp" alt="" width="700" height="535" loading="lazy">
+          <div class="xp__body">
+            <p class="xp__years">2020 – 2021</p>
+            <h3>Forum Anak Sulawesi Selatan</h3>
+            <p class="xp__role">Creative media &amp; publication staff</p>
+            <p>A children's forum under the Ministry of Women's Empowerment and Child Protection of the Republic of Indonesia.</p>
+            <a href="https://www.instagram.com/forumanaksulawesiselatan/" target="_blank" rel="noopener noreferrer">@forumanaksulawesiselatan</a>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+      <div class="contact__disc" aria-hidden="true"></div>
+      <h2 class="contact__title">Let's keep in touch!</h2>
+      <p class="contact__lead">Open to UI/UX internships, design collaborations and a good chat about either.</p>
+      <ul class="contact__links">
+        <li><a href="https://www.linkedin.com/in/hikamfajduani/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin" aria-hidden="true"></i> LinkedIn</a></li>
+        <li><a href="https://www.instagram.com/hikamfajduani/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram" aria-hidden="true"></i> Instagram</a></li>
+        <li><a href="https://github.com/hikamfajduani" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year">2026</span> Hikam Fajduani</p>
+    <a href="#top">Back to top</a>
   </footer>
+
   <script src="js/script.js"></script>
 </body>
 </html>
